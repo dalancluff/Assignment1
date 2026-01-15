@@ -1,0 +1,15 @@
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.AssemblyInfoInputs.cache
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.AssemblyInfo.cs
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.csproj.CoreCompileInputs.cache
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.sourcelink.json
+/Users/dalancluff/RiderProjects/TheDice/TheDice/bin/Debug/net10.0/TheDice
+/Users/dalancluff/RiderProjects/TheDice/TheDice/bin/Debug/net10.0/TheDice.deps.json
+/Users/dalancluff/RiderProjects/TheDice/TheDice/bin/Debug/net10.0/TheDice.runtimeconfig.json
+/Users/dalancluff/RiderProjects/TheDice/TheDice/bin/Debug/net10.0/TheDice.dll
+/Users/dalancluff/RiderProjects/TheDice/TheDice/bin/Debug/net10.0/TheDice.pdb
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.dll
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/refint/TheDice.dll
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.pdb
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/TheDice.genruntimeconfig.cache
+/Users/dalancluff/RiderProjects/TheDice/TheDice/obj/Debug/net10.0/ref/TheDice.dll
